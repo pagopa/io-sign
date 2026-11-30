@@ -1,5 +1,12 @@
 # io-func-sign-events
 
+## 2.5.2
+
+### Patch Changes
+
+- 5220129: Support managed identity for application storage while retaining connection
+  strings for local development and safe migration.
+
 ## 2.5.1
 
 ### Patch Changes
