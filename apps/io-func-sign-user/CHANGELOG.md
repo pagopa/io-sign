@@ -1,5 +1,14 @@
 # io-func-sign-user
 
+## 2.11.5
+
+### Patch Changes
+
+- 5220129: Support managed identity for application storage while retaining connection
+  strings for local development and safe migration.
+- Updated dependencies [5220129]
+  - @io-sign/io-sign@1.14.2
+
 ## 2.11.4
 
 ### Patch Changes
