@@ -20,7 +20,6 @@ locals {
       SIGN_STORAGE__queueServiceUri          = var.storage_account.queue_service_uri
       COSMOS_DB__accountEndpoint             = data.azurerm_cosmosdb_account.cosmos_sign_weu.endpoint
       CosmosDbDatabaseName                   = "issuer"
-      StorageAccountItnConnectionString      = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.sign_kv.name};SecretName=STORAGE-ACCOUNT-ITN-CONNECTION-STRING)"
       IssuerUploadedBlobContainerName        = "uploaded-documents"
       IssuerValidatedBlobContainerName       = "validated-documents"
       IoServicesApiBasePath                  = "https://api.io.pagopa.it"
