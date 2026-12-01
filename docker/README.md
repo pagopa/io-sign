@@ -76,9 +76,6 @@ restoring the removed app setting first.
 Existing local settings files must add `"USE_STORAGE_MANAGED_IDENTITY": "false"`.
 The examples and Docker env files include this setting.
 
-Existing local settings files must add `"USE_STORAGE_MANAGED_IDENTITY": "false"`.
-The examples and Docker env files include this setting.
-
 Useful commands overview
 
 - Generate env files for Docker: `pnpm run docker:generate:env`
