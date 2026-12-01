@@ -1,5 +1,12 @@
 # io-sign-backoffice-app
 
+## 2.0.13
+
+### Patch Changes
+
+- Updated dependencies [2667ad2]
+  - @io-sign/io-sign@1.14.3
+
 ## 2.0.12
 
 ### Patch Changes

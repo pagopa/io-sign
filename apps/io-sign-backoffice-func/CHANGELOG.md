@@ -1,5 +1,12 @@
 # io-sign-backoffice-func
 
+## 1.9.5
+
+### Patch Changes
+
+- Updated dependencies [2667ad2]
+  - @io-sign/io-sign@1.14.3
+
 ## 1.9.4
 
 ### Patch Changes

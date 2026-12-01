@@ -1,5 +1,15 @@
 # io-func-sign-user
 
+## 2.11.6
+
+### Patch Changes
+
+- 2667ad2: Remove the application Storage connection string from the Azure app settings
+  now that managed identity is in use, and drop the temporary client creation
+  logs, preserving local connection-string authentication.
+- Updated dependencies [2667ad2]
+  - @io-sign/io-sign@1.14.3
+
 ## 2.11.5
 
 ### Patch Changes

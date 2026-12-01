@@ -21,7 +21,6 @@ locals {
       NODE_TLS_REJECT_UNAUTHORIZED           = 0
       COSMOS_DB__accountEndpoint             = data.azurerm_cosmosdb_account.cosmos_sign_weu.endpoint
       CosmosDbDatabaseName                   = "user"
-      StorageAccountItnConnectionString      = "@Microsoft.KeyVault(VaultName=${data.azurerm_key_vault.sign_kv.name};SecretName=STORAGE-ACCOUNT-ITN-CONNECTION-STRING)"
       userUploadedBlobContainerName          = "uploaded-documents"
       userValidatedBlobContainerName         = "validated-documents"
       IoServicesApiBasePath                  = "https://api.io.pagopa.it"
