@@ -11,7 +11,7 @@ resource "azurerm_storage_account" "sign" {
   account_replication_type = "ZRS"
   access_tier              = "Hot"
 
-  public_network_access_enabled    = true
+  public_network_access            = "Enabled"
   allow_nested_items_to_be_public  = false
   shared_access_key_enabled        = true
   https_traffic_only_enabled       = true
@@ -58,8 +58,8 @@ resource "azurerm_storage_queue" "sign" {
     )
   ]))
 
-  name                 = each.key
-  storage_account_name = azurerm_storage_account.sign.name
+  name               = each.key
+  storage_account_id = azurerm_storage_account.sign.id
 
   metadata = { for k, v in var.tags : lower(k) => lower(v) }
 }
@@ -185,7 +185,7 @@ resource "azurerm_storage_management_policy" "io_sign_storage_management_policy"
 # -----------------------------------------------
 module "sign_storage_infra_ci_role" {
   source          = "pagopa-dx/azure-role-assignments/azurerm"
-  version         = "~> 1.3.2"
+  version         = "~> 5.0"
   principal_id    = data.azurerm_client_config.current.object_id
   subscription_id = data.azurerm_subscription.current.subscription_id
 

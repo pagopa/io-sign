@@ -1,6 +1,6 @@
 module "eventhub" {
   source  = "pagopa-dx/azure-event-hub/azurerm"
-  version = "~> 2.0"
+  version = "~> 3.0"
 
   environment = {
     prefix          = local.prefix
