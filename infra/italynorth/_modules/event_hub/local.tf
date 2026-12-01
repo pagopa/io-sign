@@ -18,7 +18,7 @@ locals {
     "52.29.74.207",   # PDND-DATALAKE
     "63.184.191.90",  # PDND-DATALAKE
     "63.184.95.69",   # PDND-DATALAKE
-    "93.189.21.104"   # PDND-DATALAKE
+    "63.189.21.104"   # PDND-DATALAKE
   ]
 
   hubs = [

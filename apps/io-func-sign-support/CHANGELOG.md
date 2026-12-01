@@ -1,5 +1,12 @@
 # io-func-sign-support
 
+## 1.8.16
+
+### Patch Changes
+
+- Updated dependencies [2667ad2]
+  - @io-sign/io-sign@1.14.3
+
 ## 1.8.15
 
 ### Patch Changes

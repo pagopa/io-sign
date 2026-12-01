@@ -1,5 +1,13 @@
 # @io-sign/io-sign
 
+## 1.14.3
+
+### Patch Changes
+
+- 2667ad2: Remove the application Storage connection string from the Azure app settings
+  now that managed identity is in use, and drop the temporary client creation
+  logs, preserving local connection-string authentication.
+
 ## 1.14.2
 
 ### Patch Changes
