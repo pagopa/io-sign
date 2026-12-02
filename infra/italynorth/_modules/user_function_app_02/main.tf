@@ -1,6 +1,6 @@
 module "function_sign_user_02" {
   source  = "pagopa-dx/azure-function-app/azurerm"
-  version = "~> 6.0"
+  version = "~> 8.0"
 
   environment = {
     prefix          = local.prefix
@@ -52,7 +52,7 @@ module "function_sign_user_02" {
 
 module "itn_sign_user_func_02_roles" {
   source          = "pagopa-dx/azure-role-assignments/azurerm"
-  version         = "~> 1.3.2"
+  version         = "~> 5.0"
   principal_id    = module.function_sign_user_02.function_app.function_app.principal_id
   subscription_id = data.azurerm_subscription.current.subscription_id
 
@@ -91,7 +91,7 @@ module "itn_sign_user_func_02_roles" {
 
 module "itn_sign_user_func_02_staging_roles" {
   source          = "pagopa-dx/azure-role-assignments/azurerm"
-  version         = "~> 1.3.2"
+  version         = "~> 5.0"
   principal_id    = module.function_sign_user_02.function_app.function_app.slot.principal_id
   subscription_id = data.azurerm_subscription.current.subscription_id
 
