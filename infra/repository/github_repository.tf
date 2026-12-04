@@ -1,7 +1,7 @@
 # GitHub repository module configuration
 module "github_repository" {
   source  = "pagopa-dx/github-environment-bootstrap/github"
-  version = "~> 1.0"
+  version = "~> 3.1"
 
   repository = {
     name            = "io-sign"
